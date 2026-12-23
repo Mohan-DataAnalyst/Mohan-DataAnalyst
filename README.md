@@ -1,23 +1,43 @@
-# Hi, I'm Mohan
+# Mohan | Aspiring Data Analyst (Supply Chain and Logistics)
 
-I'm moving into supply chain and logistics analytics. I'm based in Bengaluru.
+I turn logistics and sales data into dashboards that show where time and money are lost. I work with Power BI, DAX, Excel, SQL and Tableau. Based in Bengaluru.
+
+## Featured project
+
+**[Delhivery transit delay analysis](https://github.com/Mohan-DataAnalyst/delhivery-transit-analytics-powerbi)** (Power Query, DAX, Power BI)
+
+My own project on Delhivery trip data from Kaggle: 14,817 trips and 26,368 hub to hub legs.
+
+- Real trips take about 2.2 times longer than the estimated time. Hub scan windows take 3.3 times longer.
+- Gurgaon_Bilaspur_HB has the most delay as both an origin and a destination, and all five slowest lanes start or end there.
+- I cleaned the raw checkpoint data in Power Query, wrote the measures in DAX, and answered five business questions on one dashboard.
+
+## Other projects
+
+**Adventure Works manufacturing and sales analysis** (Excel, SQL, Tableau, Power BI): ExcelR group project, team of 6, 60,398 rows.
+- I built the Power BI dashboard and explained the Tableau relationship errors to the team before the panel presentation.
+- Finding: Bikes made 96.5% of revenue from only 25% of order lines. We suggested checking if Accessories and Clothing are under-priced or under-marketed.
+- Code is in the pinned repositories.
+
+**Supply chain analytics group project** (Excel, SQL, Power BI, Tableau): ExcelR group project on orders (12,000 rows) and inventory (6,228 rows).
+- KPIs covered total orders, sales revenue, fill rate, stock in hand and on-time delivery.
+- I presented the project review to our mentor.
+
+## Skills
+
+- Power BI: dashboards, DAX measures, data modelling
+- Excel: PivotTables, lookups, SUMIFS, Power Query
+- SQL: SELECT, WHERE, GROUP BY, ORDER BY (still building joins and window functions)
+- Tableau: dashboards and calculated fields
 
 ## Background
-- About 20 months in structural steel detailing, working on shop drawings, revisions and deadlines, and coordinating with modelers and checkers to meet client standards.
-- B.Tech in Civil Engineering, 2024.
-- Completed the ExcelR data analytics program.
-- Tata Group Data Visualisation job simulation (Forage), April 2026.
 
-## Projects
-- **Adventure Works manufacturing and sales analysis** (Excel, SQL, Tableau, Power BI): ExcelR group project, team of 6. I built the Power BI dashboard, and found and explained the Tableau relationship errors before the panel presentation. See the pinned repositories.
-- **Indian logistics delivery performance analysis** (SQL, Excel, Power BI): in progress.
-- **Supply chain analytics group project** (Excel, SQL, Power BI, Tableau): in progress.
-
-## Tools
-SQL | Excel (PivotTables, Power Query) | Power BI (DAX) | Tableau
+About 20 months in structural steel detailing. I prepared shop drawings, checked them for accuracy, tracked revisions and deadlines, and worked with modelers, checkers and senior engineers. I bring the same attention to detail to data. B.Tech in Civil Engineering, 2024. Completed the ExcelR data analytics program. Tata Group Data Visualisation job simulation (Forage), April 2026.
 
 ## Looking for
+
 Supply Chain, Logistics and Operations Analyst roles in Bengaluru, Hyderabad and Chennai.
 
 ## Connect
+
 LinkedIn - https://www.linkedin.com/in/endala-mohan-3b8515270
