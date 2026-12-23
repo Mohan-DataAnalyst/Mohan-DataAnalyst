@@ -19,8 +19,8 @@ My own project on Delhivery trip data from Kaggle: 14,817 trips and 26,368 hub t
 - Finding: Bikes made 96.5% of revenue from only 25% of order lines. We suggested checking if Accessories and Clothing are under-priced or under-marketed.
 - Code is in the pinned repositories.
 
-**Supply chain analytics group project** (Excel, SQL, Power BI, Tableau): ExcelR group project on orders (12,000 rows) and inventory (6,228 rows).
-- KPIs covered total orders, sales revenue, fill rate, stock in hand and on-time delivery.
+**Supply chain analytics group project** (Excel, SQL, Power BI, Tableau):Supply chain analytics group project (Excel, SQL, Power BI, Tableau): ExcelR group project on orders (12,000 rows) and inventory (6,228 rows).
+- I built the analysis from start to finish: cleaned the data in Excel, wrote the SQL queries, and built the Power BI dashboard for the KPIs (total orders, sales revenue, fill rate, stock in hand, on-time delivery).
 - I presented the project review to our mentor.
 
 ## Skills
