@@ -1,4 +1,4 @@
-# Mohan | Data Analyst | Ex-Structural Detailing (20 Months) | SQL, Python, Power BI | Turning messy data into decisions
+# Mohan | Data Analyst | Ex-Structural Detailing (20 Months) | SQL, Excel, Power BI | Turning messy data into decisions
 
 I turn logistics and sales data into dashboards that show where time and money are lost. I work with Power BI, DAX, Excel, SQL and Tableau. Based in Bengaluru.
 
