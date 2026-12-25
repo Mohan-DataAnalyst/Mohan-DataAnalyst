@@ -32,7 +32,7 @@ My own project on Delhivery trip data from Kaggle: 14,817 trips and 26,368 hub t
 
 ## Background
 
-20 months in Structural Steel Detailing. I prepared shop drawings, checked them for accuracy, tracked revisions and deadlines, and coordinated with modelers, checkers and senior engineers to deliver on time.In detailing, one wrong dimension means site rework and cost loss. I bring that same accuracy and ownership to data.B.Tech in Civil Engineering, 2024. Completed ExcelR Data Analytics Program. Tata Group Data Visualisation Job Simulation (Forage), April 2026.
+20 months in Structural Steel Detailing. I prepared shop drawings, checked them for accuracy, tracked revisions and deadlines, and coordinated with modelers, checkers and senior engineers to deliver on time. In detailing, one wrong dimension means site rework and cost loss. I bring that same accuracy and ownership to data. B.Tech in Civil Engineering, 2024. Completed ExcelR Data Analytics Program. Tata Group Data Visualisation Job Simulation (Forage), April 2026.
 
 ## Looking for
 
